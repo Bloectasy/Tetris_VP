@@ -1,0 +1,16 @@
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\bin\Release\net8.0-windows\TetrisWinForms.exe
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\bin\Release\net8.0-windows\TetrisWinForms.deps.json
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\bin\Release\net8.0-windows\TetrisWinForms.runtimeconfig.json
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\bin\Release\net8.0-windows\TetrisWinForms.dll
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\bin\Release\net8.0-windows\TetrisWinForms.pdb
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.Form1.resources
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.csproj.GenerateResource.cache
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.AssemblyInfoInputs.cache
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.AssemblyInfo.cs
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.csproj.CoreCompileInputs.cache
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.dll
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\refint\TetrisWinForms.dll
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.pdb
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\TetrisWinForms.genruntimeconfig.cache
+C:\Users\david\source\repos\TetrisWinForms\TetrisWinForms\obj\Release\net8.0-windows\ref\TetrisWinForms.dll
